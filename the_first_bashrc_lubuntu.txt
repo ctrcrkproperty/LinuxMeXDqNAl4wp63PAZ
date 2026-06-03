@@ -1,10 +1,12 @@
 #===0===
-# 17 Mei 2026
+# 10 Mei 2026
+source ~/myenv/bin/activate
 
 alias cls='clear'
 alias clsls='clear && ls'
 alias python='python3'
 alias py='python3'
+alias manca='cd mancala'
 
 # MENAMBAHKAN /USR/LOCAL/BIN KE PATH AGAR PROGRAM DI FOLDER ITU BISA DIJALANKAN LANGSUNG DARI TERMINAL
 # export PATH=$PATH:/usr/local/bin
@@ -22,10 +24,18 @@ export TMP="$HOME/.tmp_install"
 alias mydns='warp-cli connect'
 alias dnsmy='warp-cli disconnect'
 alias redmi='scrcpy -m 400 --max-fps 15 --bit-rate 500M'
+alias rd='scrcpy -m 800 --max-fps 30 --bit-rate 2M'
+alias kordinatdesktop='watch -n 0.1 xdotool getmouselocation'
+alias labelimg='python3 /home/jmswy/labelimg/labelimg.py'
 
 #SHH
 alias myssh='systemctl status ssh && echo && hostname -I'
 alias sshmy='sudo pkill sshd && sudo systemctl restart ssh'
+
+# screnshoot adb
+alias adbshot='adb exec-out screencap -p > /tmp/adb_screnshoot.png && lximage-qt /tmp/adb_screnshoot.png'
+alias capsatu='adb exec-out "LD_LIBRARY_PATH=/data/local/tmp /data/local/tmp/minicap -P 2340x1080@540x1170/0 -s" > "screen-$(date +%Y%m%d-%H%M%S).jpg"'
+alias capdua='adb exec-out "LD_LIBRARY_PATH=/data/local/tmp /data/local/tmp/minicap -P 2340x1080@2340x1080/0 -s" > "screen-$(date +%Y%m%d-%H%M%S).jpg"'
 
 #KOMPUTER:
 # rsync -avh --progress /home/jmswy/Unduhan/folder /media/veracrypt1/
@@ -208,4 +218,3 @@ echo ""
 # alias targz='echo -e "Cara Membuat file tar.gz:\n  tar -czvf namafile.tar.gz folder/\n\nCara Ekstrak file tar.gz:\n  tar -xzvf namafile.tar.gz"'
 
 #===1===
-
